@@ -67,3 +67,6 @@ rm -rf ~/.grok-hq                # nuclear — also deletes sessions/digests
 ## License
 
 MIT © 2026 Mohanad Barakat
+
+
+Like this? Tip $5 in crypto: https://nowpayments.io/payment/?iid=5335075414
